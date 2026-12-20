@@ -19,6 +19,7 @@ jobs:
           java-version: "21"
 
       - name: Build JAR
+        working-directory: ElementMagic-V2
         run: |
           if [ -f ./gradlew ]; then
             chmod +x ./gradlew
@@ -31,4 +32,4 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: ElementMagic-V2-jar
-          path: build/libs/*.jar
+          path: ElementMagic-V2/build/libs/*.jar
